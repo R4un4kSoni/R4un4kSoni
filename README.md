@@ -1,16 +1,26 @@
 <div align="center">
-  <img src="./git.gif" height='400' width="420" alt="git gif" />
+  <img src="./git.gif" width="400" height="400" alt="git gif" />
 </div>
 
 <h1 align="center">Hey, I'm Raunak 👋</h1>
 
 <p align="center">
-  <em><strong>Just a teen who codes for fun, builds random stuff, breaks things, fixes them, and vibes to Spotify along the way. 💻🎶.</em>
+  <em><strong>Just a teen who codes for fun, builds random stuff, breaks things, fixes them, and vibes to Spotify along the way. 💻🎶</strong></em>
 </p>
-
 
 ---
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/R4un4kSoni/R4un4kSoni/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/R4un4kSoni/R4un4kSoni/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/R4un4kSoni/R4un4kSoni/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+---
 
 ### 📫 Find me
 
@@ -20,5 +30,3 @@
 </p>
 
 <p align="center"><em>Thanks for stopping by — now go build something silly. ♡</em></p>
-
-![Snake animation](https://github.com/YOUR_USERNAME/YOUR_USERNAME/blob/output/github-contribution-grid-snake.svg)   
