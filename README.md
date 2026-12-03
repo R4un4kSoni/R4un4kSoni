@@ -22,44 +22,26 @@
 
 ---
 
-### 🧑‍💻 A little about me
+### 🚀 Things I've built
 
-- 🔭 Currently building **[MusicVers](https://github.com/R4un4kSoni/MusicVers)** — a desktop music player with a self-contained web UI.
-- 🌱 Learning something new every week, mostly by starting projects I probably don't need.
-- 🎨 I care about how things *feel*, not just whether they work.
-- 🐍 Most comfortable with Python, but I'll happily fight with JavaScript, TypeScript or CSS.
-- 💬 Ask me about Python, front-end experiments, or why my file organizer has opinions.
-- ⚡ Fun fact: I once built a whole birthday website just to hand out XP.
-
----
-
-### 🛠️ Tech I work with
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,git,github,linux,vscode&theme=dark" alt="tech stack" />
-</p>
-
----
-
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=R4un4kSoni&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R4un4kSoni&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=R4un4kSoni&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[MusicVers](https://github.com/R4un4kSoni/MusicVers)** | Desktop music player powered by pywebview, VLC and a self-contained SPA. [Live demo](https://r4un4ksoni.github.io/MusicVers/) | Python · JavaScript |
+| **[My Portfolio](https://github.com/R4un4kSoni/My-portfolio)** | My personal corner of the internet. [Visit](https://r4un4ksoni.github.io/My-portfolio/) | HTML · CSS |
+| **[Happy Birthday](https://github.com/R4un4kSoni/Happy-Birthday)** | An interactive birthday site with games, XP, letters and a memory book. | JavaScript · CSS |
+| **[TermiBuddy](https://github.com/R4un4kSoni/TermiBuddy)** | A little terminal companion for everyday tasks. | Python |
+| **[Automatic File Organizer](https://github.com/R4un4kSoni/Automatic_File_Organizer)** | Sorts messy folders so I don't have to. | Python |
+| **[Personal Expense Tracker](https://github.com/R4un4kSoni/Personal_Expense_Tracker)** | Keeps track of where the money quietly disappears. | Python |
+| **[Cosmic Rescue](https://github.com/R4un4kSoni/Cosmic-Rescue-A-Text-Based-Adventure)** | A text-based adventure through space. | Python |
+| **[Snake Water Gun](https://github.com/R4un4kSoni/Snake-Water-Gun---Game-)** | The childhood classic, now with fewer arguments. | Python |
 
 ---
 
 ### 📫 Find me
 
-<p>
+<p align="center">
   <a href="https://github.com/R4un4kSoni"><img src="https://img.shields.io/badge/GitHub-R4un4kSoni-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.instagram.com/raunak1_10/"><img src="instagram.png" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/raunak1_10/"><img src="./instagram.png" width="28" height="28" alt="Instagram" /></a>
 </p>
 
 <p align="center"><em>Thanks for stopping by — now go build something silly. ♡</em></p>
