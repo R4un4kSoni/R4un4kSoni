@@ -41,20 +41,6 @@
 
 ---
 
-### 🚀 Things I've built
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[MusicVers](https://github.com/R4un4kSoni/MusicVers)** | Desktop music player powered by pywebview, VLC and a self-contained SPA. [Live demo](https://r4un4ksoni.github.io/MusicVers/) | Python · JavaScript |
-| **[My Portfolio](https://github.com/R4un4kSoni/My-portfolio)** | My personal corner of the internet. [Visit](https://r4un4ksoni.github.io/My-portfolio/) | HTML · CSS |
-| **[Happy Birthday](https://github.com/R4un4kSoni/Happy-Birthday)** | An interactive birthday site with games, XP, letters and a memory book. | JavaScript · CSS |
-| **[TermiBuddy](https://github.com/R4un4kSoni/TermiBuddy)** | A little terminal companion for everyday tasks. | Python |
-| **[Automatic File Organizer](https://github.com/R4un4kSoni/Automatic_File_Organizer)** | Sorts messy folders so I don't have to. | Python |
-| **[Personal Expense Tracker](https://github.com/R4un4kSoni/Personal_Expense_Tracker)** | Keeps track of where the money quietly disappears. | Python |
-| **[Cosmic Rescue](https://github.com/R4un4kSoni/Cosmic-Rescue-A-Text-Based-Adventure)** | A text-based adventure through space. | Python |
-| **[Snake Water Gun](https://github.com/R4un4kSoni/Snake-Water-Gun---Game-)** | The childhood classic, now with fewer arguments. | Python |
-
----
 
 ### 📊 GitHub stats
 
@@ -73,7 +59,7 @@
 
 <p>
   <a href="https://github.com/R4un4kSoni"><img src="https://img.shields.io/badge/GitHub-R4un4kSoni-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://r4un4ksoni.github.io/My-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="instagram.png"><img src="https://www.instagram.com/raunak1_10/" alt="Instagram" /></a>
 </p>
 
 <p align="center"><em>Thanks for stopping by — now go build something silly. ♡</em></p>
