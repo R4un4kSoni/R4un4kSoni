@@ -59,7 +59,7 @@
 
 <p>
   <a href="https://github.com/R4un4kSoni"><img src="https://img.shields.io/badge/GitHub-R4un4kSoni-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="instagram.png"><img src="https://www.instagram.com/raunak1_10/" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/raunak1_10/"><img src="instagram.png" alt="Instagram" /></a>
 </p>
 
 <p align="center"><em>Thanks for stopping by — now go build something silly. ♡</em></p>
