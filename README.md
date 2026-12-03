@@ -1,41 +1,16 @@
 <div align="center">
-  <img src="./git.gif" width="220" alt="git gif" />
+  <img src="./git.gif" height='400' width="420" alt="git gif" />
 </div>
 
 <h1 align="center">Hey, I'm Raunak 👋</h1>
 
 <p align="center">
-  <em>I like turning small ideas into things you can click, play and break.</em>
+  <em><strong>Just a teen who codes for fun, builds random stuff, breaks things, fixes them, and vibes to Spotify along the way. 💻🎶.</em>
 </p>
 
-<p align="center">
-  <a href="https://github.com/R4un4kSoni?tab=followers">
-    <img src="https://img.shields.io/github/followers/R4un4kSoni?label=Followers&style=for-the-badge&color=6C5CE7" alt="followers" />
-  </a>
-  <a href="https://github.com/R4un4kSoni?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-12-0984E3?style=for-the-badge&logo=github&logoColor=white" alt="repositories" />
-  </a>
-  <a href="https://komarev.com/ghpvc/?username=R4un4kSoni">
-    <img src="https://komarev.com/ghpvc/?username=R4un4kSoni&label=Profile%20views&color=00B894&style=for-the-badge" alt="profile views" />
-  </a>
-</p>
 
 ---
 
-### 🚀 Things I've built
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[MusicVers](https://github.com/R4un4kSoni/MusicVers)** | Desktop music player powered by pywebview, VLC and a self-contained SPA. [Live demo](https://r4un4ksoni.github.io/MusicVers/) | Python · JavaScript |
-| **[My Portfolio](https://github.com/R4un4kSoni/My-portfolio)** | My personal corner of the internet. [Visit](https://r4un4ksoni.github.io/My-portfolio/) | HTML · CSS |
-| **[Happy Birthday](https://github.com/R4un4kSoni/Happy-Birthday)** | An interactive birthday site with games, XP, letters and a memory book. | JavaScript · CSS |
-| **[TermiBuddy](https://github.com/R4un4kSoni/TermiBuddy)** | A little terminal companion for everyday tasks. | Python |
-| **[Automatic File Organizer](https://github.com/R4un4kSoni/Automatic_File_Organizer)** | Sorts messy folders so I don't have to. | Python |
-| **[Personal Expense Tracker](https://github.com/R4un4kSoni/Personal_Expense_Tracker)** | Keeps track of where the money quietly disappears. | Python |
-| **[Cosmic Rescue](https://github.com/R4un4kSoni/Cosmic-Rescue-A-Text-Based-Adventure)** | A text-based adventure through space. | Python |
-| **[Snake Water Gun](https://github.com/R4un4kSoni/Snake-Water-Gun---Game-)** | The childhood classic, now with fewer arguments. | Python |
-
----
 
 ### 📫 Find me
 
